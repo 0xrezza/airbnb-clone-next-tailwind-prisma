@@ -121,6 +121,7 @@ export default function Modal({
                     label={actionLabel}
                   />
                 </div>
+                {footer}
               </div>
             </div>
           </div>

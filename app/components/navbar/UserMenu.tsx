@@ -4,9 +4,11 @@ import { AiOutlineMenu } from "react-icons/ai";
 import Avatar from "../Avatar";
 import { useCallback, useState } from "react";
 import MenuItem from "./MenuItem";
+import useRegisterModal from "@/app/hooks/useRegisterModal";
 
 export default function UserMenu() {
   const [isOpen, setIsOpen] = useState(false);
+  const registerModal = useRegisterModal();
   const toggleOpen = useCallback(() => {
     setIsOpen((value) => !value);
   }, []);
@@ -36,7 +38,7 @@ export default function UserMenu() {
             <>
               <MenuItem onClick={() => {}} label="Login" />
               <MenuItem
-                onClick={() => {}}
+                onClick={registerModal.onOpen}
                 label="Sign up"
               />
             </>
