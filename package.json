@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": " next build",
-    "start": "npx prisma db push && next start",
+    "build": "prisma generate && prisma migrate deploy && next build",
+    "start": " next start",
     "lint": "next lint"
   },
   "dependencies": {
