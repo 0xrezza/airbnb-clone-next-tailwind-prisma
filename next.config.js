@@ -3,7 +3,7 @@ const nextConfig = {
   images: {
     domains: [
       "avatars.githubusercontent.com",
-      "http://res.cloudinary.com/",
+      "res.cloudinary.com",
     ],
   },
 };
